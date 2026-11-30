@@ -24,7 +24,10 @@
     <!-- HEADER -->
     <header class="relative z-30 h-28.5 border-b border-[#d9ad62]/15 bg-[#111312] light:bg-[#f5ead8] light:border-[#a97526]/30">
 
-        <div class="mx-auto grid h-full max-w-362.5 grid-cols-[1fr_auto_auto] items-center gap-4 px-[5%] md:grid-cols-[240px_1fr_auto]">
+        <div class="mx-auto grid h-full max-w-362.5
+                    grid-cols-[1fr_auto]
+                    items-center gap-4 px-[5%]
+                    md:grid-cols-[240px_5fr]">
 
             <!-- LOGOTIPO -->
             <a href="#inicio" aria-label="Estilistas Asia" class="w-fit text-[#d9ad62] no-underline">
@@ -41,14 +44,14 @@
             </a>
 
             <!-- BOTÓN MENÚ MÓVIL -->
-            <button
+            <!-- <button
                 id="menuButton"
                 aria-label="Abrir menú"
                 aria-expanded="false"
                 class="grid place-items-center border-0 bg-transparent text-[#e6bd72] md:hidden">
 
                 <i data-lucide="menu" class="h-7 w-7"></i>
-            </button>
+            </button> -->
 
             <!-- NAVEGACIÓN -->
             <!-- <nav
@@ -83,14 +86,22 @@
                 type="button"
                 aria-label="Cambiar a modo claro"
                 title="Cambiar tema"
-                class="flex justify-self-end items-center rounded-full border border-[#d9ad62] bg-[#211a0d] p-[3px] text-[#f0c875]">
+                class="justify-self-end relative flex h-[50px] w-[100px] justify-between items-center rounded-full border border-[#d9ad62] bg-[#211a0d] p-[3px] text-[#f0c875] transition-colors duration-300 light:border-[#b58a42] light:bg-[#eee2cc]">
 
-                <span class="grid h-[42px] w-[42px] place-items-center rounded-full bg-[#075238] text-[#f4d28d] light:bg-[#d9ad62] light:text-[#17130c]">
-                    <i data-lucide="sun" class="h-5 w-5"></i>
+                <!-- Indicador que se desplaza -->
+                <span
+                    id="themeIndicator"
+                    class="absolute left-[3px] top-[3px] z-0 grid h-[42px] w-[42px] translate-x-0 place-items-center rounded-full bg-[#075238] text-[#f4d28d] shadow-md transition-transform duration-300 ease-in-out light:translate-x-[48px] light:bg-[#d9ad62] light:text-[#17130c]">
                 </span>
 
-                <span class="grid h-[42px] w-[42px] place-items-center rounded-full">
+                <!-- Icono luna -->
+                <span class="relative z-10 grid h-[42px] w-[42px] place-items-center">
                     <i data-lucide="moon" class="h-5 w-5"></i>
+                </span>
+
+                <!-- Icono sol -->
+                <span class="relative z-10 grid h-[42px] w-[42px] place-items-center">
+                    <i data-lucide="sun" class="h-5 w-5"></i>
                 </span>
 
             </button>
@@ -109,7 +120,7 @@
 
             <!-- TEXTO PRINCIPAL -->
             <div class="relative z-[5] w-full px-[22px] text-center md:text-left md:ml-[max(5%,calc((100vw-1370px)/2))] md:w-[51%] md:px-5">
-    
+
                 <p class="mb-[18px] text-[11px] font-semibold tracking-[4px] text-[#e5bd72] md:text-[15px] md:tracking-[6px] light:text-[#93651e]">
                     SALÓN DE BELLEZA UNISEX ·
                 </p>
@@ -396,75 +407,9 @@
 
             </div>
 
-
-            <!-- FORMULARIO -->
-            <form id="bookingForm" class="mx-auto mt-6 hidden max-w-[900px] rounded-2xl border border-[#c9943f] bg-[#151714] p-6 text-[#f8f2e8] light:bg-[#fff8ed] light:text-[#211b12]">
-
-                <div class="mb-[18px] flex items-center justify-between">
-
-                    <h2 class="m-0 font-['Cormorant_Garamond'] text-[32px]">
-                        Solicita tu cita
-                    </h2>
-
-                    <button type="button" id="closeBooking" aria-label="Cerrar" class="bg-transparent text-current">
-                        <i data-lucide="x"></i>
-                    </button>
-
-                </div>
-
-                <div class="mb-[18px] grid grid-cols-1 gap-[15px] md:grid-cols-2">
-
-                    <label class="grid gap-[7px] text-xs uppercase tracking-[1px] text-[#e1b663]">
-                        Nombre completo
-                        <input name="name" required placeholder="Tu nombre" class="h-11 rounded-lg border border-[#78603b] bg-[#0b0c0b] px-3 text-white outline-none focus:border-[#d9ad62]">
-                    </label>
-
-                    <label class="grid gap-[7px] text-xs uppercase tracking-[1px] text-[#e1b663]">
-                        Teléfono
-                        <input name="phone" type="tel" required placeholder="656 000 0000" class="h-11 rounded-lg border border-[#78603b] bg-[#0b0c0b] px-3 text-white outline-none focus:border-[#d9ad62]">
-                    </label>
-
-                    <label class="grid gap-[7px] text-xs uppercase tracking-[1px] text-[#e1b663]">
-                        Servicio
-                        <select name="service" required class="h-11 rounded-lg border border-[#78603b] bg-[#0b0c0b] px-3 text-white outline-none focus:border-[#d9ad62]">
-                            <option value="">Selecciona</option>
-                            <option>Corte de cabello</option>
-                            <option>Peinados</option>
-                            <option>Coloración</option>
-                            <option>Barbería</option>
-                            <option>Tratamientos</option>
-                        </select>
-                    </label>
-
-                    <label class="grid gap-[7px] text-xs uppercase tracking-[1px] text-[#e1b663]">
-                        Fecha
-                        <input id="bookingDate" name="date" type="date" required class="h-11 rounded-lg border border-[#78603b] bg-[#0b0c0b] px-3 text-white outline-none focus:border-[#d9ad62]">
-                    </label>
-
-                    <label class="grid gap-[7px] text-xs uppercase tracking-[1px] text-[#e1b663]">
-                        Horario
-                        <select name="time" required class="h-11 rounded-lg border border-[#78603b] bg-[#0b0c0b] px-3 text-white outline-none focus:border-[#d9ad62]">
-                            <option value="">Selecciona horario</option>
-                            <option>10:00</option>
-                            <option>11:00</option>
-                            <option>12:00</option>
-                            <option>13:00</option>
-                            <option>15:00</option>
-                            <option>16:00</option>
-                            <option>17:00</option>
-                        </select>
-                    </label>
-
-                </div>
-
-                <button type="submit" class="inline-flex h-12 items-center gap-3 rounded-xl bg-[#075238] px-6 font-bold text-white transition hover:bg-[#096b49]">
-                    Enviar solicitud
-                    <i data-lucide="arrow-right"></i>
-                </button>
-
-                <p id="bookingMessage" role="status" class="mt-3 text-sm text-[#e4bd72]"></p>
-
-            </form>
+            <div class="renderForm">
+                <?php require 'form.php'; ?>
+            </div>
 
         </section>
 
@@ -494,3 +439,9 @@
 </body>
 
 </html>
+
+<script>
+    document.querySelector('#openBooking').addEventListener('click', function() {
+
+    });
+</script>
