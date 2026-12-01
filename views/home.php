@@ -407,7 +407,7 @@
 
             </div>
 
-            <div class="renderForm">
+            <div class="renderForm hidden py-[35px]">
                 <?php require 'form.php'; ?>
             </div>
 
@@ -442,6 +442,11 @@
 
 <script>
     document.querySelector('#openBooking').addEventListener('click', function() {
+        document.querySelector('.renderForm').classList.remove('hidden');
+        document.querySelector('.renderForm').classList.add('block');
+    });
 
+    document.querySelector('#bookingForm').addEventListener('submit', function() {
+        event.preventDefault();
     });
 </script>
