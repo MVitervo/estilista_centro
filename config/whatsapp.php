@@ -1,0 +1,9 @@
+<?php
+
+return [
+    'token' => 'EAAYFZA8QFL7MBTCtgowFcpLqrZAzoktLAuaMvpDylsD4rPhZC9P15j26OOAAzO3XLhdJSMTSoJLxzl0ZAXVoETUYYFAxraC907rwWx3nZB2513TQNxgHYwg7nXQH6lsJflkEHfmk8E8y2aIMJle26KCcFVW70ie803DQXUolClJcAHASFwQNVDXC1eRjVPiIVZAPuvxjyDfZCPincJm3FjnqCuIJlG2g4TtPvvCgrmMMZCUjUpC5I6zKm3YhhRWVFOOG2ZA2nYZBjbDImh7R2JNwH9',
+    'phone_number_id' => '1408835992323160',
+    'api_version' => 'v26.0'
+];
+
+?>
