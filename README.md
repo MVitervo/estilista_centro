@@ -24,10 +24,18 @@ Whatsapp
 5. Obtener el identificador del número y un token de acceso.
 6. Conectar tu backend PHP con la API mediante peticiones HTTP.
 
+lo primero fue hacer una prueba desde la propia pagina
+Despues esa prueba se repitio, pero desde el proyecto
+ahora se esta creando una plantilla con la ayuda visual de meta
+
 */
 
 link de meta:
+// menu de administrador
 https://developers.facebook.com/apps/
+
+// crear plantilla:
+https://business.facebook.com/latest/whatsapp_manager/overview/?asset_id=1832619271409829&ir_qe_exposed=1&business_id=1864369991382935&nav_id=2171238314&redirect_session_id=534e66c7-ffc3-425a-8962-39a652cca155
 
 enrutamiento:
 
