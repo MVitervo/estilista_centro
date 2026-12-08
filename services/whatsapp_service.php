@@ -118,9 +118,9 @@ class WhatsAppService
             'to' => $telefono,
             'type' => 'template',
             'template' => [
-                'name' => 'confirmacion_de_reservacion',
+                'name' => 'estilistas_asia',
                 'language' => [
-                    'code' => 'es_MX'
+                    'code' => 'en'
                 ],
                 'components' => [
                     [
