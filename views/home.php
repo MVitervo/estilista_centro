@@ -16,7 +16,7 @@
 
     <link rel="stylesheet" href="public/css/output.css">
 
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/node_modules/lucide/dist/umd/lucide.js"></script>
 </head>
 
 <body class="m-0 bg-[#0b0c0b] text-[#f5f1e9] font-['DM_Sans'] transition-colors duration-300 light:bg-[#f5ead8] light:text-[#211b12]">
@@ -138,8 +138,8 @@
 
 </html>
 
-<script src="public/js/app.js"></script>
 <script src="/node_modules/jquery/dist/jquery.min.js"></script>
+<script src="public/js/app.js"></script>
 
 <script>
     function navigateTo(route) {
@@ -159,7 +159,6 @@
             // '/dashboard': '/views/dashboard.php'
         };
 
-        debugger;
         const view = routes[route] ?? '/views/404.php';
         $.ajax({
             url: view,
@@ -168,6 +167,7 @@
 
             success: function(response) {
                 $('#renderPage').html(response);
+                inicializarIconos();
             },
 
             error: function(xhr) {
@@ -187,8 +187,6 @@
 
     // Carga inicial
     $(function() {
-        debugger;
         renderPage(window.location.pathname);
-
     });
 </script>

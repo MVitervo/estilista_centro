@@ -13,6 +13,9 @@ despues se agrego: <link rel="stylesheet" href="/public/css/output.css"> en mi a
 
 instalar jquery:
 npm install jquery
+
+instalar lucide:
+npm install lucide
 */
 
 /*

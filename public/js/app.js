@@ -41,6 +41,14 @@ themeToggle.addEventListener('click', () => {
 });
 
 // Inicializar iconos Lucide
+/*
 document.addEventListener('DOMContentLoaded', () => {
   if (window.lucide) lucide.createIcons();
 });
+*/
+
+function inicializarIconos() {
+    if (window.lucide) {
+        window.lucide.createIcons();
+    }
+}

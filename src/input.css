@@ -1,4 +1,7 @@
 @import "tailwindcss";
 /* Variante para activar el modo claro mediante JavaScript */
 
+@source "../views/home.php";
+@source "../views/principal.php";
+@source "../views/form.php";
 @custom-variant light (&:where(.light, .light *));
