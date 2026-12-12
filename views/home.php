@@ -14,7 +14,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="public/css/output.css">
+    <!-- <link rel="stylesheet" href="public/css/output.css"> -->
+    <link rel="stylesheet" href="/public/css/output.css">
 
     <script src="/node_modules/lucide/dist/umd/lucide.js"></script>
 </head>
