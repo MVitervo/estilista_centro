@@ -1271,6 +1271,9 @@
     .hover\:bg-\[\#e5bd78\]:hover {
       background-color: #e5bd78;
     }
+    .hover\:text-\[\#b17b29\]:hover {
+      color: #b17b29;
+    }
     .hover\:text-\[\#d6aa5b\]:hover {
       color: #d6aa5b;
     }
@@ -1609,6 +1612,12 @@
   .light\:border-\[\#b58a42\]:where(.light, .light *) {
     border-color: #b58a42;
   }
+  .light\:border-\[\#c9943f\]\/40:where(.light, .light *) {
+    border-color: color-mix(in oklab, #c9943f 40%, transparent);
+  }
+  .light\:border-\[\#c9943f\]\/50:where(.light, .light *) {
+    border-color: color-mix(in oklab, #c9943f 50%, transparent);
+  }
   .light\:bg-\[\#d9ad62\]:where(.light, .light *) {
     background-color: #d9ad62;
   }
@@ -1624,8 +1633,14 @@
   .light\:bg-\[\#f5ead8\]:where(.light, .light *) {
     background-color: #f5ead8;
   }
+  .light\:bg-\[\#fff8ed\]:where(.light, .light *) {
+    background-color: #fff8ed;
+  }
   .light\:bg-\[\#fffaf1\]:where(.light, .light *) {
     background-color: #fffaf1;
+  }
+  .light\:bg-\[radial-gradient\(ellipse_at_center\,_\#fff8ed_0\%\,_\#f5ead8_70\%\)\]:where(.light, .light *) {
+    background-image: radial-gradient(ellipse at center, #fff8ed 0%, #f5ead8 70%);
   }
   .light\:from-\[\#eee0ca\]:where(.light, .light *) {
     --tw-gradient-from: #eee0ca;
@@ -1648,6 +1663,9 @@
     --tw-gradient-to: #fff8ed;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .light\:text-\[\#8b7d66\]:where(.light, .light *) {
+    color: #8b7d66;
+  }
   .light\:text-\[\#211b12\]:where(.light, .light *) {
     color: #211b12;
   }
@@ -1666,8 +1684,20 @@
   .light\:text-\[\#514536\]:where(.light, .light *) {
     color: #514536;
   }
+  .light\:text-\[\#766448\]:where(.light, .light *) {
+    color: #766448;
+  }
   .light\:text-\[\#a97526\]:where(.light, .light *) {
     color: #a97526;
+  }
+  .light\:shadow-\[\#8b7045\]\/15:where(.light, .light *) {
+    --tw-shadow-color: color-mix(in srgb, #8b7045 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, #8b7045 15%, transparent) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .light\:placeholder\:text-\[\#a69a85\]:where(.light, .light *)::placeholder {
+    color: #a69a85;
   }
   .light\:placeholder\:text-\[\#a39784\]:where(.light, .light *)::placeholder {
     color: #a39784;

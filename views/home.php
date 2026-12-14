@@ -134,7 +134,7 @@
     </footer>
 
 
-    
+
 </body>
 
 </html>
@@ -152,13 +152,20 @@
 
 
     // Renderizado
-    function renderPage(route) {
+    function renderPage(route, updateUrl = true) {
+
+        debugger;
 
         const routes = {
             '/': '/views/principal.php',
-            // '/login': '/views/login.php',
+            '/login': '/views/login.php',
             // '/dashboard': '/views/dashboard.php'
         };
+
+        // Actualizar la URL sin recargar la página
+        if (updateUrl && window.location.pathname !== route) {
+            history.pushState({}, '', route);
+        }
 
         const view = routes[route] ?? '/views/404.php';
         $.ajax({
@@ -180,14 +187,12 @@
 
     // Atrás y adelante del navegador
     window.addEventListener('popstate', function() {
-
-        renderPage(window.location.pathname);
-
+        renderPage(window.location.pathname, false);
     });
 
 
     // Carga inicial
     $(function() {
-        renderPage(window.location.pathname);
+        renderPage(window.location.pathname, false);
     });
 </script>

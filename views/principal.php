@@ -334,6 +334,21 @@
 </main>
 
 <script>
+    $("#renderPage").on("click", "a[data-route]", function(event) {
+        // Si el usuario quiere abrir en otra pestaña,
+        // dejamos que el navegador haga su comportamiento normal.
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+            return;
+        }
+        debugger;
+
+        event.preventDefault();
+
+        const route = $(this).attr("href");
+
+        renderPage(route);
+    });
+
     document.querySelector('#openBooking').addEventListener('click', function() {
         document.querySelector('.renderForm').classList.remove('hidden');
         document.querySelector('.renderForm').classList.add('block');

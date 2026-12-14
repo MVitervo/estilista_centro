@@ -1,6 +1,8 @@
 <section class="relative min-h-screen flex items-center justify-center
     overflow-hidden px-5 py-12
-    bg-[#0b0c0b] text-[#f5f1e9]">
+    bg-[#0b0c0b] text-[#f5f1e9]
+    transition-colors duration-300
+    light:bg-[#f5ead8] light:text-[#211b12]">
 
     <!-- Selector de idioma -->
     <button type="button"
@@ -14,7 +16,8 @@
 
     <!-- Fondo decorativo -->
     <div class="absolute inset-0 pointer-events-none
-        bg-[radial-gradient(ellipse_at_center,_#17130d_0%,_#0b0c0b_70%)]">
+        bg-[radial-gradient(ellipse_at_center,_#17130d_0%,_#0b0c0b_70%)]
+        light:bg-[radial-gradient(ellipse_at_center,_#fff8ed_0%,_#f5ead8_70%)]">
     </div>
 
     <!-- Tarjeta -->
@@ -22,7 +25,11 @@
         px-7 sm:px-9 py-9
         bg-[#121310]
         border border-[#c9943f]/40
-        shadow-2xl shadow-black/60">
+        shadow-2xl shadow-black/60
+        transition-colors duration-300
+        light:bg-[#fff8ed]
+        light:border-[#c9943f]/50
+        light:shadow-[#8b7045]/15">
 
         <!-- Logotipo -->
         <div class="flex items-center justify-center gap-3 mb-9">
@@ -45,11 +52,13 @@
 
         <!-- Encabezado -->
         <div class="text-center mb-8">
-            <h1 class="font-serif text-2xl text-[#f5f1e9]">
+            <h1 class="font-serif text-2xl text-[#f5f1e9]
+                light:text-[#211b12]">
                 Bienvenido de nuevo
             </h1>
 
-            <p class="text-xs mt-2 text-[#a9a195]">
+            <p class="text-xs mt-2 text-[#a9a195]
+                light:text-[#766448]">
                 Ingresa a tu espacio de trabajo
             </p>
         </div>
@@ -77,7 +86,11 @@
                     placeholder:text-[#77756e]
                     outline-none
                     focus:border-[#d6aa5b]
-                    transition-colors">
+                    transition-colors
+                    light:bg-[#fffaf1]
+                    light:text-[#211b12]
+                    light:placeholder:text-[#a69a85]
+                    light:border-[#c9943f]/40">
             </div>
 
             <!-- Contraseña -->
@@ -101,7 +114,11 @@
                         placeholder:text-[#77756e]
                         outline-none
                         focus:border-[#d6aa5b]
-                        transition-colors">
+                        transition-colors
+                        light:bg-[#fffaf1]
+                        light:text-[#211b12]
+                        light:placeholder:text-[#a69a85]
+                        light:border-[#c9943f]/40">
 
                     <button type="button"
                         id="togglePassword"
@@ -121,7 +138,8 @@
                 gap-2 text-[10px]">
 
                 <label class="flex items-center gap-2
-                    text-[#b8b0a3] cursor-pointer">
+                    text-[#b8b0a3] cursor-pointer
+                    light:text-[#766448]">
 
                     <input type="checkbox"
                         name="remember"
@@ -153,12 +171,13 @@
 
         <!-- Registro -->
         <div class="text-center mt-6">
-            <p class="text-[10px] text-[#a9a195]">
+            <p class="text-[10px] text-[#a9a195]
+                light:text-[#766448]">
                 ¿Nuevo en Estilistas Asia?
 
                 <a href="#"
                     class="text-[#d6aa5b]
-                    hover:text-[#f0c875]">
+                    hover:text-[#b17b29]">
                     Crear cuenta
                 </a>
             </p>
@@ -170,7 +189,7 @@
         <!-- Seguridad -->
         <div class="flex items-center justify-center gap-2
             text-center text-[9px] leading-relaxed
-            text-[#77756e]">
+            text-[#77756e] light:text-[#8b7d66]">
 
             <i data-lucide="shield-check"
                 class="w-3 h-3 shrink-0 text-[#006b48]"></i>

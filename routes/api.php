@@ -8,7 +8,7 @@
 
 // $controller = new AppointmentSchedulesController($schedulesService);
 
-$router = new Router($container); // tanto $router como $container existen en el archivo index.php (Esta es una instancia)
+// $router = new Router($container); // Esta instancia ya existe en index.php no se debe de volver a declarar aqui
 
 
 

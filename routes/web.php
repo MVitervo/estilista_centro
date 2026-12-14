@@ -5,3 +5,7 @@ $router->get('/', function () {
     require './views/home.php';
 });
 
+$router->get('/login', function () {
+    require './views/home.php';
+});
+
