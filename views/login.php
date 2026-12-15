@@ -1,5 +1,5 @@
-<section class="relative min-h-screen flex items-center justify-center
-    overflow-hidden px-5 py-12
+<section class="relative flex items-center justify-center
+    overflow-hidden px-5 py-5
     bg-[#0b0c0b] text-[#f5f1e9]
     transition-colors duration-300
     light:bg-[#f5ead8] light:text-[#211b12]">
@@ -133,28 +133,6 @@
                 </div>
             </div>
 
-            <!-- Opciones -->
-            <div class="flex items-center justify-between
-                gap-2 text-[10px]">
-
-                <label class="flex items-center gap-2
-                    text-[#b8b0a3] cursor-pointer
-                    light:text-[#766448]">
-
-                    <input type="checkbox"
-                        name="remember"
-                        class="accent-[#006b48]">
-
-                    Mantener sesión iniciada
-                </label>
-
-                <a href="#"
-                    class="text-[#d6aa5b]
-                    hover:text-[#f0c875] transition-colors">
-                    ¿Olvidaste tu contraseña?
-                </a>
-            </div>
-
             <!-- Botón -->
             <button type="submit"
                 class="w-full h-11 mt-2
@@ -169,36 +147,40 @@
 
         </form>
 
-        <!-- Registro -->
-        <div class="text-center mt-6">
-            <p class="text-[10px] text-[#a9a195]
-                light:text-[#766448]">
-                ¿Nuevo en Estilistas Asia?
-
-                <a href="#"
-                    class="text-[#d6aa5b]
-                    hover:text-[#b17b29]">
-                    Crear cuenta
-                </a>
-            </p>
-        </div>
-
         <!-- Separador -->
         <div class="h-px bg-[#c9943f]/30 my-6"></div>
 
-        <!-- Seguridad -->
-        <div class="flex items-center justify-center gap-2
-            text-center text-[9px] leading-relaxed
-            text-[#77756e] light:text-[#8b7d66]">
-
-            <i data-lucide="shield-check"
-                class="w-3 h-3 shrink-0 text-[#006b48]"></i>
-
-            <span>
-                Tu información está protegida y se utiliza
-                únicamente para gestionar tu acceso.
-            </span>
-        </div>
-
     </div>
 </section>
+
+<script>
+    $(document).on('submit', '#loginForm', function(event) {
+        debugger;
+        event.preventDefault();
+
+        const login = $('#loginForm').serialize();
+
+        $.ajax({
+            method: 'POST',
+            url: '/api/login',
+            data: login,
+            dataType: 'json',
+
+            success: function(response) {
+                if (response.status === 'success') {
+                    $('#btnLogout').removeClass('hidden');
+                    $('#btnLogout').addClass('inline-flex');
+                    // Actualizar el estado de autenticación
+                    window.isAdminAuthenticated = true;
+                    loadPage('/list_register');
+                } else {
+                    modalError(response.message);
+                }
+            },
+
+            error: function(xhr) {
+                modalError('No fue posible iniciar sesión. Inténtalo nuevamente.');
+            }
+        });
+    });
+</script>

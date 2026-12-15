@@ -159,7 +159,7 @@
         const routes = {
             '/': '/views/principal.php',
             '/login': '/views/login.php',
-            // '/dashboard': '/views/dashboard.php'
+            '/list_customers': '/views/list_customers.php'
         };
 
         // Actualizar la URL sin recargar la página

@@ -9,3 +9,6 @@ $router->get('/login', function () {
     require './views/home.php';
 });
 
+$router->get('/list_customers', function () {
+    require './views/home.php';
+});
