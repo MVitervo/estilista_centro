@@ -155,7 +155,7 @@
 
 <script>
     $(document).on('submit', '#loginForm', function(event) {
-        debugger;
+        
         event.preventDefault();
 
         const login = $('#loginForm').serialize();
@@ -167,12 +167,14 @@
             dataType: 'json',
 
             success: function(response) {
+                debugger;
                 if (response.status === 'success') {
-                    $('#btnLogout').removeClass('hidden');
-                    $('#btnLogout').addClass('inline-flex');
+                    // $('#btnLogout').removeClass('hidden');
+                    // $('#btnLogout').addClass('inline-flex');
                     // Actualizar el estado de autenticación
                     window.isAdminAuthenticated = true;
-                    loadPage('/list_register');
+                    // loadPage('/list_register');
+                    renderPage('/list_customers');
                 } else {
                     modalError(response.message);
                 }

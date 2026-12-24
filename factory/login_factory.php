@@ -10,4 +10,5 @@ class LoginFactory
         return $login;
     }
 }
+
 ?>

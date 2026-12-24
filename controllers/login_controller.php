@@ -1,5 +1,4 @@
 <?php
-require './models/login_model.php';
 
 class LoginController
 {

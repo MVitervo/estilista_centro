@@ -18,6 +18,11 @@
     <link rel="stylesheet" href="/public/css/output.css">
 
     <script src="/node_modules/lucide/dist/umd/lucide.js"></script>
+
+    <script src="/views/modals/modal_error.js"></script>
+    <script src="/views/modals/modal_success.js"></script>
+    <script src="/views/modals/modal_confirmation.js"></script>
+    <script src="/views/modals/modal_session_expired.js"></script>
 </head>
 
 <body class="m-0 bg-[#0b0c0b] text-[#f5f1e9] font-['DM_Sans'] transition-colors duration-300 light:bg-[#f5ead8] light:text-[#211b12]">
@@ -112,7 +117,18 @@
 
 
     <div id="renderPage">
+    </div>
 
+    <div class="modalError">
+    </div>
+
+    <div class="modalSuccess">
+    </div>
+
+    <div class="modalConfirmation">
+    </div>
+
+    <div class="modalSession">
     </div>
 
 
@@ -153,8 +169,6 @@
 
     // Renderizado
     function renderPage(route, updateUrl = true) {
-
-        debugger;
 
         const routes = {
             '/': '/views/principal.php',

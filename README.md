@@ -96,3 +96,19 @@ $(function() {
     renderPage(window.location.pathname);
 
 });
+
+/*
+Base de datos
+
+CREATE TABLE Users (
+	Id INT IDENTITY (1, 1),
+	Username VARCHAR (20),
+	[Password] VARCHAR (100),
+	LastEditBy VARCHAR (100),
+	LastEditDt DATETIME
+)
+
+INSERT INTO Users (Username, Password, LastEditBy, LastEditDt)
+VALUES ('miguel', 'ovretiv', 'miguel.vitervo', GETDATE())
+
+*/

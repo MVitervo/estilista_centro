@@ -10,6 +10,9 @@
 
 // $router = new Router($container); // Esta instancia ya existe en index.php no se debe de volver a declarar aqui
 
-
+$router->post('/api/login', [
+    LoginController::class,
+    'singIn'
+]);
 
 ?>

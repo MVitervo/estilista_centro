@@ -3,6 +3,11 @@
 require './core/router.php';
 require './core/container.php';
 
+require './controllers/login_controller.php';
+require './controllers/list_customer_controller.php';
+
+require './services/login_service.php';
+
 require './models/login_model.php';
 
 require './factory/login_factory.php';

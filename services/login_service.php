@@ -10,12 +10,15 @@ class LoginService
     }
 
     public function login(Login $login): array
-    {
+    {       
+        $hash = password_hash($login->password, PASSWORD_DEFAULT);
+
+echo $hash;
         try {
 
             // Buscar únicamente el usuario y su contraseña almacenada
             $query = "SELECT Username, Password
-                      FROM usernames
+                      FROM Users
                       WHERE Username = :Username";
 
             $stmt = $this->conn->prepare($query);
@@ -29,7 +32,7 @@ class LoginService
             // Verificar que el usuario exista y que la contraseña coincida
             if (
                 !$user ||
-                !password_verify($login->password, $user['Password'])
+                !password_verify($login->password, $user['Password']) // continuar con esta parte de aqui para tener la contraseña en un formato hash
             ) {
                 return [
                     'status' => 'error',
