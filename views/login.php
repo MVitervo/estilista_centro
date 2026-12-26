@@ -174,6 +174,7 @@
                     // Actualizar el estado de autenticación
                     window.isAdminAuthenticated = true;
                     // loadPage('/list_register');
+                    debugger;
                     renderPage('/list_customers');
                 } else {
                     modalError(response.message);

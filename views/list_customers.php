@@ -1,4 +1,5 @@
 <main>
+        Lista de pacientes
         <table class="appoinmentTable w-full min-w-250 border-collapse
             text-left text-sm">
 

@@ -169,7 +169,7 @@
 
     // Renderizado
     function renderPage(route, updateUrl = true) {
-
+        debugger;
         const routes = {
             '/': '/views/principal.php',
             '/login': '/views/login.php',
